@@ -1,0 +1,16 @@
+scenario,area,source,TWh
+Without heat recovery,DK1 large networks,CHP-BACK-PRESSURE,6.52
+Without heat recovery,DK1 large networks,ELECT-TO-HEAT,2.11
+Without heat recovery,DK1 large networks,INTERSEASONAL-HEAT-STORAGE,1.11
+Without heat recovery,DK2 large networks (Copenhagen),CHP-BACK-PRESSURE,5.61
+Without heat recovery,DK2 large networks (Copenhagen),ELECT-TO-HEAT,2.37
+Without heat recovery,DK2 large networks (Copenhagen),INTERSEASONAL-HEAT-STORAGE,0.86
+Without heat recovery,DK2 large networks (Copenhagen),INTRASEASONAL-HEAT-STORAGE,0.08
+With heat recovery,DK1 large networks,CHP-BACK-PRESSURE,2.69
+With heat recovery,DK1 large networks,INTERSEASONAL-HEAT-STORAGE,0.25
+With heat recovery,DK1 large networks,INTRASEASONAL-HEAT-STORAGE,1.4
+With heat recovery,DK2 large networks (Copenhagen),CHP-BACK-PRESSURE,3.85
+With heat recovery,DK2 large networks (Copenhagen),INTERSEASONAL-HEAT-STORAGE,0.23
+With heat recovery,DK2 large networks (Copenhagen),INTRASEASONAL-HEAT-STORAGE,0.67
+With heat recovery,DK1 large networks,ELECTROLYSER-HEAT,6.49
+With heat recovery,DK2 large networks (Copenhagen),ELECTROLYSER-HEAT,4.58

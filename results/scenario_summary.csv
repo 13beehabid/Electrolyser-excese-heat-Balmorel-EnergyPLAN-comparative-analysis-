@@ -1,0 +1,9 @@
+case,scenario,offshore_wind_DK1_GW,offshore_wind_DK2_GW,electrolyser_DK_GW_el,electrolyser_DK1_GW_el,electrolyser_DK2_GW_el,electrolyser_electricity_DK_TWh,full_load_hours_DK1,full_load_hours_DK2,hydrogen_from_electrolysis_DK_TWh,hydrogen_export_DE_TWh,system_cost_MEUR,heat_price_DK1_large_EUR_MWh,heat_price_DK2_large_EUR_MWh,heat_available_TWh,heat_used_TWh,heat_used_share,heat_used_share_DK1,heat_used_share_DK2,heat_recovery_GW
+"2050 main (35 GW DK1, 4750 h cap)",Without heat recovery,35.0,0.62,34.94,28.41,6.53,164.6,4750.0,4537,120.2,93.4,83867.2,12.0,12.4,,,,,,
+"2050 main (35 GW DK1, 4750 h cap)",With heat recovery,35.0,0.62,38.03,29.56,8.47,180.7,4750.0,4750,132.5,105.4,83694.6,9.0,8.8,43.36,11.07,0.255,0.192,0.475,2.47
+2050 no hour cap (35 GW DK1),Without heat recovery,35.0,0.62,34.03,28.25,5.78,192.4,5988.0,4021,140.1,111.4,83821.2,12.3,12.4,,,,,,
+2050 no hour cap (35 GW DK1),With heat recovery,35.0,0.62,35.94,27.79,8.15,208.6,6116.0,4738,152.2,124.2,83617.7,7.0,9.0,50.06,13.3,0.266,0.217,0.48,2.83
+"2050 national 35 GW, no hour cap",Without heat recovery,23.97,11.03,32.05,21.67,10.37,184.8,5798.0,5701,134.4,101.7,83530.4,12.3,12.3,,,,,,
+"2050 national 35 GW, no hour cap",With heat recovery,23.97,11.03,32.92,21.84,11.08,201.3,6057.0,6232,146.6,118.2,83299.5,8.4,8.9,48.32,12.97,0.268,0.226,0.35,3.4
+2030 dataset default,Without heat recovery,1.6,1.05,0.42,0.0,0.42,1.2,,2848,0.8,0.9,58823.1,13.1,13.1,,,,,,
+2030 dataset default,With heat recovery,1.6,1.05,1.52,0.87,0.65,9.8,6172.0,6702,6.4,1.0,58802.7,13.0,13.2,2.34,1.78,0.759,0.784,0.729,0.36

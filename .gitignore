@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.gdx
+*.lst
+*.log
+225a/
+225b/

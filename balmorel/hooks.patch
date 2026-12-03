@@ -1,0 +1,94 @@
+diff --git a/base/addons/_hooks/balbase4.inc b/base/addons/_hooks/balbase4.inc
+index a7af16c2..90c7e030 100644
+--- a/base/addons/_hooks/balbase4.inc
++++ b/base/addons/_hooks/balbase4.inc
+@@ -26,4 +26,8 @@ $ifi %BalancingMarket%==yes       $include   "../../base/addons/balancing_market
+ $ifi %INDIVUSERS%==yes       $include   "../../base/addons/indivusers/bb4/indivusers_balbase4.inc";
+ $ifi %OPTIFLOW%==yes         $include         "../../base/addons/optiflow/bb4/optiflow_balbase4.inc";
+ 
++* ELYSHEAT add-on (portfolio case, see addons/elysheat/README.md)
++$ifi %ELYSHEAT%==yes  $include   "../../base/addons/elysheat/elysheat_balbase4.inc";
++* DKSCEN add-on (portfolio case, see addons/dkscen/README.md)
++$ifi %DKSCEN%==yes  $include   "../../base/addons/dkscen/dkscen_balbase4.inc";
+ $label endoffile
+diff --git a/base/addons/_hooks/eqndecdef.inc b/base/addons/_hooks/eqndecdef.inc
+index eacacb60..2701541d 100644
+--- a/base/addons/_hooks/eqndecdef.inc
++++ b/base/addons/_hooks/eqndecdef.inc
+@@ -37,4 +37,8 @@ $ifi %BalancingMarket%==yes       $include   "../../base/addons/balancing_market
+ $ifi %INDIVUSERS%==yes       $include   "../../base/addons/indivusers/bb4/indivusers_eqndecdef.inc";
+ $ifi %OPTIFLOW%==yes $include "../../base/addons/optiflow/bb4/optiflow_eqndecdef.inc";
+ 
++* ELYSHEAT add-on (portfolio case, see addons/elysheat/README.md)
++$ifi %ELYSHEAT%==yes  $include   "../../base/addons/elysheat/elysheat_eqndecdef.inc";
++* DKSCEN add-on (portfolio case, see addons/dkscen/README.md)
++$ifi %DKSCEN%==yes  $include   "../../base/addons/dkscen/dkscen_eqndecdef.inc";
+ $label endoffile
+diff --git a/base/addons/_hooks/pardeclare.inc b/base/addons/_hooks/pardeclare.inc
+index 5e87fece..b7ecb234 100644
+--- a/base/addons/_hooks/pardeclare.inc
++++ b/base/addons/_hooks/pardeclare.inc
+@@ -34,4 +34,8 @@ $ifi %ANC_SERV%==yes  $include   "../../base/addons/ancilliary_services/ancillia
+ $ifi %CCS%==yes  $include   "../../base/addons/CCS/bb4/CCS_pardeclare.inc";
+ $ifi %INDIVUSERS%==yes       $include   "../../base/addons/indivusers/bb4/indivusers_pardeclare.inc";
+ 
++* ELYSHEAT add-on (portfolio case, see addons/elysheat/README.md)
++$ifi %ELYSHEAT%==yes  $include   "../../base/addons/elysheat/elysheat_pardeclare.inc";
++* DKSCEN add-on (portfolio case, see addons/dkscen/README.md)
++$ifi %DKSCEN%==yes  $include   "../../base/addons/dkscen/dkscen_pardeclare.inc";
+ $label endoffile
+diff --git a/base/addons/_hooks/qheq.inc b/base/addons/_hooks/qheq.inc
+index 87c87f50..5ea24a3d 100644
+--- a/base/addons/_hooks/qheq.inc
++++ b/base/addons/_hooks/qheq.inc
+@@ -21,4 +21,6 @@ $ifi %vqdebug%==yes   $setglobal equation qheq
+ $ifi %vqdebug%==yes   $include   "../../base/addons/vqdebug/bb4/vqdebug_equations.inc";
+ 
+ 
++* ELYSHEAT add-on (portfolio case, see addons/elysheat/README.md)
++$ifi %ELYSHEAT%==yes  $include   "../../base/addons/elysheat/elysheat_qheq.inc";
+ $label endoffile
+diff --git a/base/addons/_hooks/qobj.inc b/base/addons/_hooks/qobj.inc
+index d21cf019..b1e474cb 100644
+--- a/base/addons/_hooks/qobj.inc
++++ b/base/addons/_hooks/qobj.inc
+@@ -39,4 +39,6 @@ $ifi %vqdebug%==yes   $setglobal equation qobj
+ $ifi %vqdebug%==yes   $include   "../../base/addons/vqdebug/bb4/vqdebug_equations.inc";
+ 
+ 
++* ELYSHEAT add-on (portfolio case, see addons/elysheat/README.md)
++$ifi %ELYSHEAT%==yes  $include   "../../base/addons/elysheat/elysheat_qobj.inc";
+ $label endoffile
+diff --git a/base/addons/_hooks/solveend.inc b/base/addons/_hooks/solveend.inc
+index c5d21b2d..de6be52b 100644
+--- a/base/addons/_hooks/solveend.inc
++++ b/base/addons/_hooks/solveend.inc
+@@ -15,4 +15,6 @@ $ifi %EV%==yes      $include        "../../base/addons/EV/bb4/EV_m2zero.inc";
+ $ifi not %bb4%==yes $goto endoffile
+ 
+ 
++* ELYSHEAT add-on (portfolio case, see addons/elysheat/README.md)
++$ifi %ELYSHEAT%==yes  $include   "../../base/addons/elysheat/elysheat_output.inc";
+ $label endoffile
+diff --git a/base/addons/_hooks/vardeclare.inc b/base/addons/_hooks/vardeclare.inc
+index b65558e8..00783a65 100644
+--- a/base/addons/_hooks/vardeclare.inc
++++ b/base/addons/_hooks/vardeclare.inc
+@@ -39,4 +39,6 @@ $ifi %vqdebug%==yes       $include   "../../base/addons/vqdebug/bb4/vqdebug_decl
+ 
+ 
+ 
++* ELYSHEAT add-on (portfolio case, see addons/elysheat/README.md)
++$ifi %ELYSHEAT%==yes  $include   "../../base/addons/elysheat/elysheat_vardeclare.inc";
+ $label endoffile
+diff --git a/base/addons/_hooks/varloupfx.inc b/base/addons/_hooks/varloupfx.inc
+index 8757cfff..a5121a1f 100644
+--- a/base/addons/_hooks/varloupfx.inc
++++ b/base/addons/_hooks/varloupfx.inc
+@@ -8,3 +8,6 @@ $ontext
+ *todo
+ $ifi not %forcedoutage%==''     $include "../../base/addons/forcedoutage/forcedoutage_code.inc";
+ $offtext
++
++* DKSCEN add-on (portfolio case, see addons/dkscen/README.md)
++$ifi %DKSCEN%==yes  $include   "../../base/addons/dkscen/dkscen_varloupfx.inc";

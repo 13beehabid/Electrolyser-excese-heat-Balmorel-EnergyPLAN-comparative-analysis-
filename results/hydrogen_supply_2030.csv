@@ -1,0 +1,6 @@
+scenario,source,TWh
+Without heat recovery,Electrolysis,0.79
+Without heat recovery,Steam reforming with CCS,12.72
+With heat recovery,Electrolysis,6.39
+With heat recovery,Steam reforming without CCS,0.22
+With heat recovery,Steam reforming with CCS,8.58

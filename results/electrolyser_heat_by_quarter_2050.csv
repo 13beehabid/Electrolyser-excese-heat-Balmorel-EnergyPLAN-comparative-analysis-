@@ -1,0 +1,9 @@
+area,quarter,available_TWh,used_TWh,used_share
+DK1 large networks,Jan,2.96,2.76,0.934
+DK1 large networks,Apr,13.52,2.3,0.17
+DK1 large networks,Jul,11.8,0.27,0.023
+DK1 large networks,Oct,5.42,1.16,0.213
+DK2 large networks (Copenhagen),Jan,1.71,1.71,1.0
+DK2 large networks (Copenhagen),Apr,2.99,1.95,0.653
+DK2 large networks (Copenhagen),Jul,3.08,0.05,0.016
+DK2 large networks (Copenhagen),Oct,1.88,0.87,0.465
