@@ -8,6 +8,8 @@ This project repeats a question from my PhD with a different kind of model. It f
 
 This is a portfolio case built on the open Balmorel model and its public dataset. It does not use any utility's data, and the results depend on that dataset.
 
+**Slides:** [presentation](presentation/) summarises the case in 11 slides.
+
 ## Set-up
 
 - **Model.** Balmorel 5.03 in BB4 mode (investments and operation optimised together, at least total cost), with the public Balmorel dataset and its hydrogen, heat transmission, industry and individual heating add-ons. Solved with HiGHS (interior point method), about two minutes per run.
@@ -117,6 +119,7 @@ scripts/extract_results.py  reads the result files (GDX) and writes the CSV tabl
 scripts/make_figures.py     draws the figures from the CSV tables
 results/                    CSV tables behind every number above
 figures/                    the four figures
+presentation/               slide deck with the results (PowerPoint, think-cell charts)
 CHANGES.md                  every change made to Balmorel
 ```
 
