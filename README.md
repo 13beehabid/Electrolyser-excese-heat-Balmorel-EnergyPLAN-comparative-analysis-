@@ -8,7 +8,7 @@ This project repeats a question from my PhD with a different kind of model. It f
 
 This is a portfolio case built on the open Balmorel model and its public dataset. It does not use any utility's data, and the results depend on that dataset.
 
-**Slides:** [presentation](presentation/) summarises the case in 11 slides.
+**Slides:** [PDF](presentation/Electrolyser%20excess%20heat%20-%20Balmorel%20-%20EnergyPLAN.pdf) (view in the browser) or [PowerPoint](presentation/Electrolyser%20excess%20heat%20-%20Balmorel%20-%20EnergyPLAN.pptx), 11 slides.
 
 ## Set-up
 
@@ -119,7 +119,7 @@ scripts/extract_results.py  reads the result files (GDX) and writes the CSV tabl
 scripts/make_figures.py     draws the figures from the CSV tables
 results/                    CSV tables behind every number above
 figures/                    the four figures
-presentation/               slide deck with the results (PowerPoint, think-cell charts)
+presentation/               slide deck with the results (PDF, and PowerPoint with think-cell charts)
 CHANGES.md                  every change made to Balmorel
 ```
 
